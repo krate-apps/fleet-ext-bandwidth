@@ -12,16 +12,44 @@
 </p>
 
 <p align="center">
+  <a href="#configuration">Configuration</a> ·
   <a href="#install">Install</a> ·
   <a href="https://github.com/krate-apps/fleet">Fleet</a> ·
   <a href="https://github.com/krate-apps/fleet-official-bucket">Official bucket</a> ·
   <a href="https://github.com/krate-apps/fleet-official-bucket/blob/main/extensions.md">All extensions</a> ·
   <a href="https://github.com/krate-apps/fleet/blob/main/docs/developer/create-extension.md">Create an extension</a>
+
 </p>
 
 ---
 
 <p align="center"><code>org.fleet.bandwidth</code> · official Fleet extension · SDK worker package</p>
+
+
+<!-- fleet-config:start -->
+## Configuration
+
+Turn this extension **on/off** with **Extensions → Activate / Deactivate**. There is no separate Enabled checkbox in settings; Apply only saves options. After a Fleet host upgrade, use **Reload workers** if RPC returns `extension worker not active`.
+
+### Parameters
+
+#### Default limits (KiB/s)
+
+Default upload and download limits in KiB/s (0 = unlimited). Applied per torrent on each client.
+
+| Parameter | Type | Required | Notes |
+| --- | --- | --- | --- |
+| Default upload (KiB/s, 0 = unlimited) (`defaultUpKiBps`) | number | yes | — |
+| Default download (KiB/s, 0 = unlimited) (`defaultDownKiBps`) | number | yes | — |
+
+### Actions
+
+| Action | Notes |
+| --- | --- |
+| Set bandwidth… | Primary; Target: `selection` |
+| Clear bandwidth | Target: `selection` |
+
+<!-- fleet-config:end -->
 
 ## Install
 
