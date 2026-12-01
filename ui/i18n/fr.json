@@ -1,0 +1,10 @@
+{
+  "actions.clear-limits.label": "Effacer la bande passante",
+  "actions.set-limits.label": "Définir la bande passante…",
+  "forms.bandwidth-settings.description": "Défaut upload and download limits in KiB/s (0 = unlimited). Applied per torrent on each client.",
+  "forms.bandwidth-settings.fields.defaultDownKiBps.label": "Défaut download (KiB/s, 0 = unlimited)",
+  "forms.bandwidth-settings.fields.defaultUpKiBps.label": "Défaut upload (KiB/s, 0 = unlimited)",
+  "forms.bandwidth-settings.title": "Défaut limits (KiB/s)",
+  "pages.bandwidth.title": "Bande passante Limits",
+  "panels.bandwidth.title": "Bande passante"
+}

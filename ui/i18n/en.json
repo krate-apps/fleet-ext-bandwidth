@@ -1,0 +1,10 @@
+{
+  "actions.clear-limits.label": "Clear bandwidth",
+  "actions.set-limits.label": "Set bandwidth…",
+  "forms.bandwidth-settings.description": "Default upload and download limits in KiB/s (0 = unlimited). Applied per torrent on each client.",
+  "forms.bandwidth-settings.fields.defaultDownKiBps.label": "Default download (KiB/s, 0 = unlimited)",
+  "forms.bandwidth-settings.fields.defaultUpKiBps.label": "Default upload (KiB/s, 0 = unlimited)",
+  "forms.bandwidth-settings.title": "Default limits (KiB/s)",
+  "pages.bandwidth.title": "Bandwidth Limits",
+  "panels.bandwidth.title": "Bandwidth"
+}

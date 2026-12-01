@@ -1,54 +1,54 @@
 {
-  "schema": 1,
+  "schema": 2,
   "extensionId": "org.fleet.bandwidth",
   "pages": [
     {
       "id": "bandwidth",
-      "title": "Bandwidth Limits",
+      "title": "pages.bandwidth.title",
       "route": "/ext/org.fleet.bandwidth/bandwidth"
     }
   ],
   "actions": [
     {
       "id": "set-limits",
-      "label": "Set bandwidth…",
+      "label": "actions.set-limits.label",
       "target": "selection",
       "primary": true
     },
     {
       "id": "clear-limits",
-      "label": "Clear bandwidth",
+      "label": "actions.clear-limits.label",
       "target": "selection"
     }
   ],
   "panels": [
     {
       "id": "bandwidth",
-      "title": "Bandwidth",
+      "title": "panels.bandwidth.title",
       "placement": "settings"
     }
   ],
   "forms": [
     {
       "id": "bandwidth-settings",
-      "title": "Default limits (KiB/s)",
+      "title": "forms.bandwidth-settings.title",
       "loadMethod": "ext.bandwidth.getSettings",
       "submitMethod": "ext.bandwidth.saveSettings",
       "fields": [
         {
           "name": "defaultUpKiBps",
-          "label": "Default upload (KiB/s, 0 = unlimited)",
+          "label": "forms.bandwidth-settings.fields.defaultUpKiBps.label",
           "kind": "number",
           "required": true
         },
         {
           "name": "defaultDownKiBps",
-          "label": "Default download (KiB/s, 0 = unlimited)",
+          "label": "forms.bandwidth-settings.fields.defaultDownKiBps.label",
           "kind": "number",
           "required": true
         }
       ],
-      "description": "Default upload and download limits in KiB/s (0 = unlimited). Applied per torrent on each client."
+      "description": "forms.bandwidth-settings.description"
     }
   ]
 }
